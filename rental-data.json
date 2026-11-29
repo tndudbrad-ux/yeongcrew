@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T04:11:14.064Z",
+  "updatedAt": "2026-11-29T17:27:14.311Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 62,
+  "count": 61,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -243,21 +243,6 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021094",
-      "provider": "LH",
-      "ltype": "국민임대",
-      "name": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
-      "region": "경상남도",
-      "units": null,
-      "target": "무주택 등 · 자격은 공고문 확인",
-      "rcritStart": "2026-12-01",
-      "rcritEnd": "2026-12-02",
-      "winnerDate": "2027-02-26",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
       "id": "LH-2015122300021069",
       "provider": "LH",
       "ltype": "국민임대",
@@ -269,6 +254,21 @@
       "rcritEnd": "2026-12-02",
       "winnerDate": "2027-02-26",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
+      "id": "LH-2015122300021094",
+      "provider": "LH",
+      "ltype": "국민임대",
+      "name": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+      "region": "경상남도",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2026-12-01",
+      "rcritEnd": "2026-12-02",
+      "winnerDate": "2027-02-26",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
@@ -753,21 +753,6 @@
       "_src": "sh-web"
     },
     {
-      "id": "LH-2015122300021105",
-      "provider": "LH",
-      "ltype": "매입임대",
-      "name": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
-      "region": "전국",
-      "units": null,
-      "target": "입주자모집공고일(2026.11.24.) 현재 사업대상지역에 주민등록이 등재되어 있는 65세 이상(1961.11.24 이전 출생)의 무주택세대구성원으로서, 아래의 1, 2순위 자격을 갖춘 자(공고문 참조)",
-      "rcritStart": "2026-12-21",
-      "rcritEnd": "2026-12-23",
-      "winnerDate": "9999-01-01",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
       "id": "LH-2015122300021086",
       "provider": "LH",
       "ltype": "매입임대",
@@ -779,6 +764,21 @@
       "rcritEnd": "2026-12-23",
       "winnerDate": "9999-01-01",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
+      "id": "LH-2015122300021105",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "region": "전국",
+      "units": null,
+      "target": "입주자모집공고일(2026.11.24.) 현재 사업대상지역에 주민등록이 등재되어 있는 65세 이상(1961.11.24 이전 출생)의 무주택세대구성원으로서, 아래의 1, 2순위 자격을 갖춘 자(공고문 참조)",
+      "rcritStart": "2026-12-21",
+      "rcritEnd": "2026-12-23",
+      "winnerDate": "9999-01-01",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
@@ -796,21 +796,6 @@
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021128&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "note": null,
       "_src": "lh-api"
-    },
-    {
-      "id": "SH-313011",
-      "provider": "SH",
-      "ltype": "기타",
-      "name": "2027년 서초주거안심종합센터 희망돌보미(사무지원)모집공고",
-      "region": "서울",
-      "units": null,
-      "target": "서울주택도시개발공사 임대주택 거주 입주민(성뒤마을 임시이주 세대 포함)",
-      "rcritStart": "2027-01-04",
-      "rcritEnd": "2027-12-31",
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313011",
-      "note": "공고 2026-11-09",
-      "_src": "sh-web"
     },
     {
       "id": "SH-heemang-housing-2026",
