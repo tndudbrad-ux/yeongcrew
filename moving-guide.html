@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>이사·매매·잔금일 단계별 체크리스트 - 부비 로드맵 - 부비</title>
-<meta name="description" content="매매 계약 전 7단계, 잔금일 7단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 체크할 때마다 진행률이 저장됩니다.">
+<meta name="description" content="매매 계약 전 7단계, 잔금 전·당일·후 15단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 잔금일을 넣으면 D-day·추가 비용 합계·인쇄용 한 장까지.">
 <link rel="canonical" href="https://boobi.ai.kr/moving-guide.html">
 <meta name="twitter:title" content="이사·매매·잔금일 단계별 체크리스트 - 부비 로드맵">
-<meta name="twitter:description" content="매매 계약 전 7단계, 잔금일 7단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 체크할 때마다 진행률이 저장됩니다.">
+<meta name="twitter:description" content="매매 계약 전 7단계, 잔금 전·당일·후 15단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 잔금일을 넣으면 D-day·추가 비용 합계·인쇄용 한 장까지.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <meta name="author" content="부비 (원대시투)">
 <meta name="naver-site-verification" content="6429e086856e0a2fee422121e0cb17072d2edc3a" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%238FE9E4'/%3E%3Cstop offset='1' stop-color='%231B918D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='url(%23g)' stroke-width='13'/%3E%3C/svg%3E">
 <meta property="og:title" content="이사·매매·잔금일 단계별 체크리스트 - 부비 로드맵 - 부비">
-<meta property="og:description" content="매매 계약 전 7단계, 잔금일 7단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 체크할 때마다 진행률이 저장됩니다.">
+<meta property="og:description" content="매매 계약 전 7단계, 잔금 전·당일·후 15단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 잔금일을 넣으면 D-day·추가 비용 합계·인쇄용 한 장까지.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://boobi.ai.kr/moving-guide.html">
 <meta property="og:site_name" content="부비 - 부동산 비서">
@@ -92,9 +92,97 @@ footer a{color:#B9DCD9;margin:0 8px}
 .rmBtn.main:hover{transform:translateY(-1px)}
 .rmBtn.ext{background:rgba(61,139,253,.08);color:#2A7DE8;border:1.5px solid rgba(61,139,253,.28)}
 .rmBtn.ext:hover{background:rgba(61,139,253,.15)}
+/* ── 잔금 플래너 ─────────────────────────────────────────────────────────
+   잔금일 탭만 구조가 다르다. 날짜를 받아 준비·당일·이후 세 구간으로 나누고,
+   같은 날 나가는 돈과 들고 갈 것을 한 화면에서 챙긴다. */
+.jgPlan{margin-top:16px;border-radius:18px;padding:18px 18px 16px;
+  background:radial-gradient(120% 170% at 92% -20%,rgba(61,139,253,.14),transparent 55%),radial-gradient(130% 170% at -8% 120%,rgba(42,193,188,.16),transparent 55%),linear-gradient(135deg,rgba(255,255,255,.95),rgba(255,255,255,.7));
+  border:1.5px solid #DCEEEC;box-shadow:0 10px 30px rgba(13,42,41,.07)}
+.jgPlanT{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.jgPlanT .ttl{font-size:1rem;font-weight:700;letter-spacing:-.02em}
+.jgDd{margin-left:auto;font-size:.95rem;font-weight:800;color:#fff;padding:5px 14px;border-radius:999px;
+  background:linear-gradient(115deg,#26C6B9 0%,#3D8BFD 72%);box-shadow:0 5px 14px rgba(61,139,253,.25);white-space:nowrap}
+.jgF{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.jgF label{display:block;min-width:0}
+.jgF label.w{grid-column:1/-1}
+.jgF .lb{display:block;font-size:.78rem;font-weight:600;color:var(--sub);margin-bottom:5px}
+.jgF input{width:100%;min-width:0;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:.95rem;
+  background:#fff;color:var(--forest);font-family:inherit}
+.jgF input:focus,.jgRow input:focus{outline:none;border-color:var(--mint);box-shadow:0 0 0 3px rgba(42,193,188,.13)}
+.jgMsg{font-size:.84rem;color:var(--sub);margin-top:12px;line-height:1.65;word-break:keep-all}
+.jgMsg.ok{color:#178C88}
+.jgMsg.warn{color:#B4541A;background:#FFF6EC;border:1px solid #F6DDBF;border-radius:12px;padding:10px 12px}
+.jgMsg .strong{font-weight:700}
+.jgSec{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:22px 0 2px}
+.jgTag{font-size:.74rem;font-weight:800;letter-spacing:.02em;color:#fff;padding:4px 11px;border-radius:999px;
+  background:linear-gradient(115deg,#26C6B9 0%,#3D8BFD 72%);white-space:nowrap}
+.jgSec .nm{font-size:1rem;font-weight:700;letter-spacing:-.02em}
+.jgSec .dt{font-size:.8rem;color:var(--sub)}
+.jgSec .now{font-size:.72rem;font-weight:700;color:#2A7DE8;background:#EAF3FE;border:1px solid #CFE0FF;border-radius:999px;padding:3px 9px}
+.jgGrid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:26px}
+.jgBox{border:1.5px solid var(--line);border-radius:16px;padding:18px 16px;background:#fff;min-width:0}
+.jgBoxT{font-size:.98rem;font-weight:700;letter-spacing:-.02em;margin-bottom:4px;display:flex;align-items:baseline;gap:8px}
+.jgBoxT .cnt{font-size:.78rem;font-weight:600;color:var(--sub)}
+.jgBoxS{font-size:.8rem;color:var(--sub);margin-bottom:10px;line-height:1.6;word-break:keep-all}
+.jgRow{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #EEF5F4}
+.jgRow .k{flex:1;min-width:0;font-size:.86rem;line-height:1.4;word-break:keep-all}
+.jgRow .k a{color:#2A7DE8;font-size:.76rem;font-weight:600;margin-left:4px;white-space:nowrap}
+.jgRow input{flex:0 0 118px;width:118px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;font-size:.9rem;
+  text-align:right;font-family:inherit;color:var(--forest);background:#fff}
+.jgRow .u{font-size:.8rem;color:var(--sub)}
+.jgSum{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:11px 0 2px;font-weight:700;font-size:.92rem}
+.jgSum .v{color:#2A7DE8;font-size:1.02rem}
+.jgNeed{margin-top:12px;border-radius:12px;background:#F0F6FF;border:1px solid #CFE0FF;padding:12px 13px;font-size:.84rem;line-height:1.65;color:#2E4B49;word-break:keep-all}
+.jgNeed .big{display:block;font-size:1.08rem;font-weight:800;color:#2A7DE8;margin:2px 0}
+.jgDoc{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #EEF5F4;cursor:pointer;font-size:.88rem;-webkit-user-select:none;user-select:none}
+.jgDoc .bx{flex:0 0 22px;width:22px;height:22px;border-radius:7px;border:2px solid #CBD5D3;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.78rem;transition:.12s}
+.jgDoc.on .bx{background:#20A6A2;border-color:#20A6A2}
+.jgDoc.on .tx{color:#20A6A2}
+.jgPrintBtn{width:100%;margin-top:18px;padding:15px;border:none;border-radius:14px;cursor:pointer;font-family:inherit;
+  background:linear-gradient(115deg,#26C6B9 0%,#3D8BFD 60%,#8B6CF6 100%);color:#fff;font-size:1rem;font-weight:700;
+  box-shadow:0 8px 20px rgba(61,139,253,.28);transition:.15s}
+.jgPrintBtn:hover{transform:translateY(-1px)}
+.jgPrintBtn .sm{display:block;font-size:.78rem;font-weight:400;opacity:.9;margin-top:2px}
+@media(max-width:700px){.jgGrid{grid-template-columns:1fr}}
+@media(max-width:420px){.jgF{grid-template-columns:1fr}}
+@media(max-width:380px){.jgRow input{flex-basis:100px;width:100px}}
+
+/* ── 인쇄용 한 장 ── 화면에서는 숨겨 두고, 인쇄할 때만 이것만 남긴다 */
+#jgPrint{display:none}
+@media print{
+  @page{size:A4;margin:11mm 12mm}
+  body.jgPrinting>*:not(#jgPrint){display:none!important}
+  body.jgPrinting{background:#fff}
+  body.jgPrinting #jgPrint{display:block;color:#0D2A29;font-size:9.2pt;line-height:1.38;word-break:keep-all;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pH{display:flex;align-items:center;gap:9px;border-bottom:2.2pt solid #20A6A2;padding-bottom:7pt}
+  .pH img{width:25pt;height:25pt}
+  .pH .t{font-size:16pt;font-weight:800;letter-spacing:-.03em}
+  .pH .s{margin-left:auto;font-size:8.6pt;color:#547471;text-align:right}
+  .pI{display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:14pt;margin:7pt 0 2pt}
+  .pI div{border-bottom:.8pt solid #9DB7B4;padding-bottom:3pt;font-size:9.4pt;min-height:15pt}
+  .pI .k{color:#547471;margin-right:5pt}
+  .pS{display:flex;align-items:center;gap:7pt;margin:6.5pt 0 1pt}
+  .pS .g{font-size:7.8pt;font-weight:800;color:#fff;background:#20A6A2;border-radius:99pt;padding:1.6pt 7.5pt}
+  .pS .n{font-size:10.6pt;font-weight:800}
+  .pS .d{font-size:8.2pt;color:#547471}
+  .pS::after{content:"";flex:1;border-bottom:.6pt solid #C9DDDB}
+  .pR{display:flex;gap:7pt;align-items:flex-start;padding:2.2pt 0;border-bottom:.5pt solid #E3EEEC;break-inside:avoid}
+  .pB{flex:0 0 10.5pt;width:10.5pt;height:10.5pt;border:1.1pt solid #0D2A29;border-radius:2pt;margin-top:1.2pt;
+    font-size:8pt;line-height:9pt;text-align:center;font-weight:800}
+  .pN{flex:0 0 13pt;font-weight:800;color:#20A6A2;font-size:9.4pt}
+  .pT{font-weight:700;font-size:9.4pt}
+  .pD{display:block;font-size:7.9pt;color:#547471;font-weight:400}
+  .pG{display:grid;grid-template-columns:1.2fr 1fr;gap:20pt;margin-top:4pt}
+  .pC{display:flex;justify-content:space-between;gap:8pt;padding:2.3pt 0;border-bottom:.5pt solid #E3EEEC;font-size:9.2pt}
+  .pC .v{color:#547471;white-space:nowrap}
+  .pC.sum{border-top:1.2pt solid #0D2A29;border-bottom:none;font-weight:800;margin-top:1pt}
+  .pC.sum .v{color:#0D2A29}
+  .pF{margin-top:6pt;font-size:7.6pt;color:#7C9794;border-top:.5pt solid #E3EEEC;padding-top:5pt}
+}
 </style>
 <link rel="stylesheet" href="/hwon-ui.css?v=3">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "이사·매매·잔금일 단계별 체크리스트 - 부비 로드맵", "description": "매매 계약 전 7단계, 잔금일 7단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 체크할 때마다 진행률이 저장됩니다.", "datePublished": "2026-07-07", "dateModified": "2026-08-30", "author": {"@type": "Organization", "name": "부비", "url": "https://boobi.ai.kr/"}, "publisher": {"@type": "Organization", "name": "부비", "url": "https://boobi.ai.kr/", "logo": {"@type": "ImageObject", "url": "https://boobi.ai.kr/icon-512.png"}}, "mainEntityOfPage": "https://boobi.ai.kr/moving-guide.html", "image": "https://boobi.ai.kr/og-boobi.png", "inLanguage": "ko-KR"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "이사·매매·잔금일 단계별 체크리스트 - 부비 로드맵", "description": "매매 계약 전 7단계, 잔금 전·당일·후 15단계, 이사날·이사 후 9단계 — 부동산 실무를 옆에서 하나씩 챙겨주는 부비 로드맵. 잔금일을 넣으면 D-day·추가 비용 합계·인쇄용 한 장까지.", "datePublished": "2026-07-07", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "부비", "url": "https://boobi.ai.kr/"}, "publisher": {"@type": "Organization", "name": "부비", "url": "https://boobi.ai.kr/", "logo": {"@type": "ImageObject", "url": "https://boobi.ai.kr/icon-512.png"}}, "mainEntityOfPage": "https://boobi.ai.kr/moving-guide.html", "image": "https://boobi.ai.kr/og-boobi.png", "inLanguage": "ko-KR"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://boobi.ai.kr/"}, {"@type": "ListItem", "position": 2, "name": "칼럼", "item": "https://boobi.ai.kr/column.html"}, {"@type": "ListItem", "position": 3, "name": "이사·매매·잔금일 단계별 체크리스트 - 부비 로드맵", "item": "https://boobi.ai.kr/moving-guide.html"}]}</script>
 <style>.tool-box>h1{font-size:1.2rem;font-weight:500;letter-spacing:-.02em;margin:0 0 18px;display:flex;align-items:center;gap:10px;color:var(--forest)}.tool-box>h1::before{content:"";flex:0 0 12px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 30% 22%, rgba(255,255,255,.95) 0 14%, transparent 26%),linear-gradient(180deg,#8FE9E4,#1B918D);-webkit-mask:radial-gradient(circle, transparent 0 2.5px, #000 3px);mask:radial-gradient(circle, transparent 0 2.5px, #000 3px);box-shadow:0 0 9px var(--glow)}</style>
 </head>
@@ -118,15 +206,17 @@ footer a{color:#B9DCD9;margin:0 8px}
 <div class="crumb"><a href="/">홈</a> › 부비 로드맵 (단계별 실무 가이드)</div>
 <div class="tool-box">
 <h1>부비 로드맵 — 옆에서 같이 걷는 실무 가이드</h1>
-<p style="font-size:.9rem;color:var(--sub)">부동산은 "알아서 하세요"의 연속이라 무섭습니다. 부비가 단계마다 <b>무엇을, 왜, 어떻게</b> 해야 하는지 알려드릴게요. 체크하면 진행률이 저장됩니다.</p>
+<p style="font-size:.9rem;color:var(--sub)">부동산은 "알아서 하세요"의 연속이라 무섭습니다. 부비가 단계마다 <b>무엇을, 왜, 어떻게</b> 해야 하는지 알려드릴게요. 체크하면 진행률이 저장됩니다. <b>잔금</b> 탭에서는 잔금일을 넣으면 남은 날짜와 그날 나갈 돈을 계산하고, 들고 갈 한 장으로 뽑아 드려요.</p>
 <div class="seg" id="rmTab" style="margin-top:14px">
 <button data-t="0" class="on">🏠 매매 계약 전</button>
-<button data-t="1">💰 잔금일 (D-Day)</button>
+<button data-t="1">💰 잔금 전·당일·후</button>
 <button data-t="2">📦 이사날·이사 후</button>
 </div>
 <div style="margin-top:16px;background:var(--cream);border-radius:10px;height:10px;overflow:hidden"><div id="rmBar" style="height:100%;width:0%;background:linear-gradient(90deg,#33CCC7,#20A6A2);transition:.3s"></div></div>
 <div id="rmProg" style="font-size:.8rem;color:var(--sub);margin-top:6px">0 / 0 완료</div>
+<div id="jgTop" hidden></div>
 <div id="rmWrap" style="margin-top:8px"></div>
+<div id="jgBottom" hidden></div>
 </div>
 <div class="rel"><h2 class="sec">로드맵과 함께 쓰는 툴</h2><div class="grid">
 <a class="card" href="/jeonse-safety-check.html"><div class="ic">🔍</div><h3>등기부 체크</h3><p>계약 전·잔금일 아침 필수</p></a>
@@ -153,7 +243,7 @@ footer a{color:#B9DCD9;margin:0 8px}
 <section class="bg-sec">
 <article class="bg-card">
 <h2>이사와 잔금일은 '기한이 있는 일'의 연속입니다</h2>
-<p>집을 사고파는 과정에서 가장 많이 터지는 사고는 조건을 잘못 따져서가 아니라 <b>날짜를 놓쳐서</b> 생깁니다. 실거래 신고, 전월세 신고, 취득세 신고, 소유권이전등기, 양도세 예정신고는 전부 법정 기한이 있고, 하루만 넘겨도 과태료나 가산세가 붙습니다. 이 로드맵이 계약 전 7단계, 잔금일 7단계, 이사날·이사 후 9단계로 쪼개져 있는 이유는, 각 단계가 다음 단계의 기산일이 되기 때문입니다.</p>
+<p>집을 사고파는 과정에서 가장 많이 터지는 사고는 조건을 잘못 따져서가 아니라 <b>날짜를 놓쳐서</b> 생깁니다. 실거래 신고, 전월세 신고, 취득세 신고, 소유권이전등기, 양도세 예정신고는 전부 법정 기한이 있고, 하루만 넘겨도 과태료나 가산세가 붙습니다. 이 로드맵이 계약 전 7단계, 잔금 전·당일·후 15단계, 이사날·이사 후 9단계로 쪼개져 있는 이유는, 각 단계가 다음 단계의 기산일이 되기 때문입니다.</p>
 <h3>놓치면 돈이 나가는 5개의 기한</h3>
 <ul>
 <li><b>부동산 실거래 신고 — 계약일부터 30일</b>: 매매계약을 하면 신고 의무가 생깁니다. 보통 중개사가 처리하지만, 직거래라면 본인이 해야 합니다.</li>
@@ -165,6 +255,15 @@ footer a{color:#B9DCD9;margin:0 8px}
 <div class="bg-law"><b>법령 근거</b><br>실거래 신고는 「부동산 거래신고 등에 관한 법률」 제3조, 주택 임대차 계약 신고는 같은 법 제6조의2에 근거합니다. 전월세 신고제는 4년의 계도기간이 끝나 <b>2025년 6월 1일 이후 체결된 계약</b>부터 실제로 과태료가 부과되고 있으며, 지연·미신고는 금액과 기간에 따라 2만~30만원, 거짓 신고는 100만원입니다. 소유권이전등기 기한은 「부동산등기 특별조치법」 제2조, 취득세 신고·납부는 지방세법 제20조, 양도세 예정신고는 소득세법 제105조가 각각 정하고 있습니다.</div>
 <h3>사례로 보기</h3>
 <div class="bg-case">3월 10일에 전세 계약(보증금 2억원)을 하고 5월 20일에 입주한 세입자를 예로 들어 보겠습니다. "이사할 때 전입신고하면서 같이 하지 뭐"라고 미뤘다면, 신고 기한인 <b>4월 9일</b>은 이미 지나 있습니다. 계약일 기준 30일이기 때문입니다. 게다가 전월세 신고를 하면 확정일자가 자동으로 부여되는데, 이걸 미루는 동안 집주인이 근저당을 새로 설정하면 우선순위에서 밀립니다. 주택임대차보호법 제3조상 대항력은 전입신고 다음 날 0시부터 생기고, 제3조의2의 우선변제권은 대항력과 확정일자를 모두 갖춰야 작동합니다. 잔금을 치른 날 오후에 근저당이 들어오는 사고가 실제로 발생하는 이유가 이 <b>하루의 시차</b>입니다.</div>
+<h3>잔금은 당일보다 그 전 주가 더 중요합니다</h3>
+<p>잔금일에 일이 꼬이는 이유를 따라가 보면 대부분 며칠 전에 정해져 있습니다. 이체 한도가 모자라 돈이 안 넘어가거나, 대출 실행 시간이 약속과 어긋나거나, 잔금 말고 나가는 돈을 계산해 두지 않아 통장이 비는 경우입니다. 그래서 잔금 탭은 <b>잔금 전 준비(D-7~D-1), 잔금 당일, 잔금 후</b> 세 구간으로 나눴습니다. 잔금일을 넣으면 구간마다 날짜가 붙고, 주말이나 오후로 잡혀 있으면 부비가 먼저 알려 드립니다.</p>
+<ul>
+<li><b>평일 오전</b>: 은행 창구와 등기소가 열려 있어야 대출 실행, 근저당 말소, 등기 접수가 같은 날 끝납니다. 문제가 생겨도 수습할 시간이 남습니다.</li>
+<li><b>송금 직전 등기부</b>: 계약 뒤에 새로 생긴 가압류나 근저당은 돈을 보내기 전에만 막을 수 있습니다. 보낸 뒤에는 돌려받는 싸움이 됩니다.</li>
+<li><b>동시 말소</b>: 매도인의 근저당은 잔금으로 갚고 같은 날 말소 접수까지 가야 합니다. 나중에 지워 주겠다는 약속은 근거가 남지 않습니다.</li>
+<li><b>잔금 말고 나가는 돈</b>: 취득세, 중개보수, 법무사 보수에 더해 소유권이전등기를 할 때는 국민주택채권을 사야 하는데, 대부분 사자마자 되팔아 그 차액(할인 비용)만 부담합니다. 법무사 견적서에 함께 적혀 옵니다.</li>
+<li><b>등기 후 확인</b>: 등기가 끝나면 등기부를 다시 떼어 소유자가 내 이름인지, 지우기로 한 권리가 지워졌는지 봅니다. 등기필정보는 다시 발급되지 않으니 영수증과 함께 보관하세요.</li>
+</ul>
 <h3>한 줄 정리</h3>
 <p>이사는 짐을 옮기는 일이 아니라 <b>기한을 관리하는 일</b>입니다. 계약일, 잔금일, 전입신고일, 등기접수일은 서로 다른 법의 기산일이 되고, 그 사이의 며칠이 보증금과 세금을 좌우합니다. 특히 잔금을 치르는 날에는 등기부를 한 번 더 떼어 잔금 직전까지 새로운 권리가 설정되지 않았는지 확인하고, 같은 날 전입신고와 확정일자까지 마치는 것이 안전합니다. 체크박스를 채울 때마다 진행률이 저장되니, 배우자나 가족과 같은 목록을 보며 나눠 처리하셔도 됩니다.</p>
 <p class="bg-note">2026년 8월 기준으로 정리했습니다. 신고 대상과 과태료는 지역·계약 시점·지자체 운영에 따라 달라질 수 있으니 관할 구청이나 부동산거래관리시스템에서 확인하세요.</p>
@@ -179,6 +278,7 @@ footer a{color:#B9DCD9;margin:0 8px}
 <span style="font-size:.75rem;color:#5D8683">상호 원대시투 · 대표 정수영 · 사업자등록번호 102-32-62074 · 서울특별시 동대문구 천장산로13길 15, 303동 201호(이문동, 이문아이파크자이) · 전화 010-2553-4297 · 이메일 tndud.brad@gmail.com</span>
 </div></footer>
 
+<div id="jgPrint" aria-hidden="true"></div>
 <script>
 var RM=[
 [ // 매매 계약 전
@@ -190,15 +290,7 @@ var RM=[
  ["명의 결정 — 부부라면 계약 전에","공동명의 vs 단독명의는 계약서 쓰기 전에 정해야 합니다. 취득세는 같지만 양도세·종부세·대출이 갈립니다. <a href='/myeongui-check.html'>명의 자가진단</a>으로 13개 질문에 답해보세요.<div class='rmBtns'><a class='rmBtn main' href='/myeongui-check.html' onclick='event.stopPropagation()'>👥 명의 자가진단</a></div>"],
  ["계약금 입금 전 최종 확인 3가지","① 입금 계좌가 등기부상 소유자 명의인지 ② 계약서의 주소·면적이 등기부와 일치하는지 ③ 특약(대출 미승인 해제, 하자 처리, 잔금일 조정)이 들어갔는지. 이 세 개 확인 전에는 절대 이체하지 마세요.<div class='rmBtns'><a class='rmBtn main' href='/contract-check.html' onclick='event.stopPropagation()'>🔍 계약서 체크</a></div>"]
 ],
-[ // 잔금일
- ["아침: 등기부등본 다시 발급","잔금일 아침, 등기부를 새로 발급해서 계약 후 새로 잡힌 근저당·압류가 없는지 확인합니다. 계약~잔금 사이에 등기를 치는 사기가 실제로 있습니다. 1분이면 확인돼요.<div class='rmBtns'><a class='rmBtn ext' href='https://www.iros.go.kr' target='_blank' rel='noopener' onclick='event.stopPropagation()'>🏛️ 인터넷등기소 ↗</a></div>"],
- ["매도인의 대출 상환(말소) 확인","매도인에게 근저당이 있으면, 잔금 중 일부로 그 자리에서 대출을 갚고 말소하는 게 일반적입니다. 은행 직원이 동석하거나 상환 영수증·말소 접수증을 확인하세요. 법무사가 이걸 체크해주니 법무사 선임을 아끼지 마세요."],
- ["관리비·공과금 정산","관리사무소에서 잔금일 기준 중간 정산서를 받아 매도인과 정산합니다. 장기수선충당금(세입자가 있었다면), 선수관리비 승계 여부도 이때 정리. 도시가스는 검침 후 정산 요청하세요."],
- ["잔금 이체 — 반드시 소유자 계좌로","등기부상 소유자 명의 계좌로만 이체합니다. 이체 한도를 미리 올려두세요(1일 한도 확인 — 은행 앱에서 하루 전에!). 이체 확인 후 영수증을 받고, 열쇠·도어락 비밀번호·각종 카드키를 인수합니다."],
- ["소유권이전등기 당일 접수","법무사가 매도인의 등기필증, 인감증명서 등을 받아 당일 등기소에 접수합니다. 셀프등기도 가능하지만 대출이 껴 있으면 은행이 법무사를 지정하는 경우가 많아요. 접수증을 꼭 받아두세요."],
- ["(전세·월세라면) 전입신고 + 확정일자 당일 처리","잔금 치르고 그 발로 주민센터(또는 정부24)에서 전입신고와 확정일자를 받으세요. 다음 날 0시부터 대항력이 생깁니다. 하루 미루면 그 하루 사이 근저당이 잡힐 경우 내 보증금이 후순위로 밀립니다.<div class='rmBtns'><a class='rmBtn ext' href='https://www.gov.kr' target='_blank' rel='noopener' onclick='event.stopPropagation()'>🏛️ 정부24 전입신고 ↗</a></div>"],
- ["취득세 신고·납부 (60일 이내, 등기 시엔 당일)","등기를 치려면 취득세를 먼저 내야 합니다. 위택스(wetax.go.kr)에서 전자 납부 가능. 법무사가 대행하면 영수증을 확인하세요. <a href='/acquisition-tax.html'>취득세 계산기</a>로 금액을 미리 맞춰보고 가면 당황할 일이 없어요.<div class='rmBtns'><a class='rmBtn ext' href='https://www.wetax.go.kr' target='_blank' rel='noopener' onclick='event.stopPropagation()'>💳 위택스 납부 ↗</a><a class='rmBtn main' href='/acquisition-tax.html' onclick='event.stopPropagation()'>🧾 취득세 계산기</a></div>"]
-],
+null, // 잔금 탭은 아래 JG 로 따로 그린다 — 구간이 셋이라 모양이 다르다
 [ // 이사날·이사 후
  ["이사 전 준비: 엘리베이터 예약 + 이사업체 재확인","관리사무소에 이사 날짜를 알리고 엘리베이터 사용을 예약하세요(사용료가 있는 곳도 있음). 이사업체엔 전날 확정 전화 — 시간, 사다리차 여부, 추가 비용 조건을 문자로 남기세요."],
  ["도시가스 전·출입 신청","이사 3일 전까지 지역 도시가스에 전출(구집)·전입(새집) 신청. 이사 당일 기사님 방문 시간대를 예약해야 가스레인지·보일러를 쓸 수 있습니다. 당일 예약은 거의 불가능하니 미리!"],
@@ -211,27 +303,287 @@ var RM=[
  ["관리사무소 입주 신고 + 입주민 등록","차량 등록(주차), 공동현관 비밀번호, 분리수거 요일, 관리비 자동이체 설정까지. 10분 투자로 첫 달 생활이 편해집니다."]
 ]
 ];
+/* ══════════════════════════════════════════════════════════════════════
+   잔금일 탭 — 잔금 플래너
+   ────────────────────────────────────────────────────────────────────
+   예전에는 '잔금일 7단계'가 한 줄로 서 있었다. 그런데 잔금에서 터지는
+   사고의 절반은 당일이 아니라 그 전 주에 씨가 뿌려진다 — 이체 한도를
+   안 올려 뒀거나, 대출 실행 시간을 안 맞춰 뒀거나. 그래서 구간을 셋으로
+   나눴다: 미리 해 둘 일 / 그날 할 일 / 끝난 뒤 확인할 일.
+
+   항목은 순서(index)가 아니라 id 로 저장한다. 나중에 항목을 끼워 넣어도
+   이미 체크해 둔 것이 엉뚱한 줄로 옮겨 가지 않게.
+   ══════════════════════════════════════════════════════════════════════ */
+var IROS="<a class='rmBtn ext' href='https://www.iros.go.kr' target='_blank' rel='noopener'>🏛️ 인터넷등기소 ↗</a>";
+var JG=[
+ {k:'pre',tag:'D-7 ~ D-1',nm:'잔금 전 준비',items:[
+  {id:'p1',t:'잔금일은 평일 오전으로 잡기',
+   s:'은행·등기소가 열려 있어야 문제가 생겨도 그날 수습할 수 있어요',
+   d:"잔금은 돈만 보내는 날이 아니라 대출 실행, 근저당 말소, 등기 접수가 한꺼번에 맞물리는 날입니다. 은행 창구와 등기소가 열려 있는 <b>평일 오전</b>에 시작해야, 서류가 하나 빠지거나 이체가 막혀도 그날 안에 해결할 수 있어요. 금요일 오후나 연휴 전날은 일이 꼬이면 며칠을 넘기게 되니 피하는 편이 좋습니다. 위 플래너에 날짜와 시간을 넣으면 부비가 바로 봐 드려요."},
+  {id:'p2',t:'이체 한도 미리 올려두기',
+   s:'1회·1일 한도 둘 다 확인 — 은행 방문이 필요할 수 있어요',
+   d:"큰돈을 한 번에 보내려면 <b>1회 한도와 1일 한도</b>가 모두 넉넉해야 합니다. 앱에서 바로 안 올라가고 영업점 방문이나 OTP 발급이 필요한 경우가 많으니, 전날이 아니라 며칠 전에 확인하세요. 아래 '추가 비용' 칸을 채우면 그날 내 계좌에서 나갈 돈을 계산해 드립니다."},
+  {id:'p3',t:'대출 실행 시간·계좌 확인하기',
+   s:'대출금이 몇 시에, 누구 계좌로 나가는지 담당자에게 확인',
+   d:"대출을 끼고 산다면 대출금이 <b>몇 시에, 어느 계좌로</b> 나가는지 은행 담당자에게 물어보세요. 매도인 계좌로 바로 가는지, 내 계좌를 거치는지에 따라 내가 직접 보낼 금액이 달라집니다. 실행이 약속 시간보다 늦으면 모두가 중개사무소에서 기다리게 돼요. 은행이 법무사를 지정하는지도 이때 같이 확인하세요.<div class='rmBtns'><a class='rmBtn main' href='/loan-calculator.html'>🧮 DSR 계산기</a></div>"},
+  {id:'p4',t:'잔금 말고 필요한 돈 계산해 두기',
+   s:"아래 '추가 비용' 칸에 금액을 적어 두세요",
+   d:"잔금 말고도 취득세, 중개보수, 법무사 보수, 국민주택채권 할인 비용, 관리비 정산금, 이사비가 같은 날 전후로 나갑니다. 법무사에게 <b>견적서</b>를 받으면 취득세와 채권 할인 비용까지 한 장에 정리돼 오니, 받은 숫자를 아래 '추가 비용' 칸에 옮겨 적으세요.<div class='rmBtns'><a class='rmBtn main' href='/acquisition-tax.html'>🧾 취득세 계산기</a><a class='rmBtn main' href='/brokerage-calculator.html'>🤝 중개보수 계산기</a></div>"}
+ ]},
+ {k:'day',tag:'D-DAY',nm:'잔금 당일',items:[
+  {id:'d1',t:'등기부는 송금 직전에 다시 떼기',
+   s:'계약 뒤 새로 생긴 가압류·근저당이 없는지 마지막 확인',
+   d:"계약하고 나서 가압류나 근저당이 새로 생기지 않았는지, <b>돈을 보내기 직전에</b> 한 번 더 확인합니다. 아침에 뗀 것도 몇 시간 사이에 달라질 수 있어요. 계약과 잔금 사이에 등기를 치는 사기가 실제로 있습니다. 부비 등기부 체크에 올리면 위험 요소를 찾아 드려요.<div class='rmBtns'>"+IROS+"<a class='rmBtn main' href='/jeonse-safety-check.html'>🔍 등기부 체크</a></div>"},
+  {id:'d2',t:'매도인 본인과 서류 원본 확인하기',
+   s:'신분증·등기권리증·인감증명서는 원본, 등기부상 소유자와 같은 사람인지',
+   d:"매도인 신분증의 사람과 <b>등기부상 소유자</b>가 같은지 직접 봅니다. 등기권리증(등기필정보)과 매도용 인감증명서도 사본이나 사진이 아니라 원본이어야 해요. 대리인이 나왔다면 위임장과 소유자 본인의 인감증명서를 확인하고, 가능하면 소유자와 통화까지 하세요."},
+  {id:'d3',t:"'나중에 말소할게요'는 거절하기",
+   s:'매도인 근저당은 잔금과 동시에 상환·말소 접수되는지 확인',
+   d:"매도인 대출(근저당)이 남아 있으면 잔금으로 그 자리에서 갚고, <b>말소 접수까지 같은 날</b> 이뤄져야 합니다. \"며칠 뒤에 지워 드릴게요\"는 받아들이지 마세요. 상환 영수증과 말소 접수 여부를 법무사와 함께 확인합니다. 이걸 챙겨 주는 사람이 법무사이니 선임 비용을 아끼지 마세요."},
+  {id:'d4',t:'보내기 전에 집 상태 다시 보기',
+   s:'하자·두고 가기로 한 옵션·짐 정리를 이체 전에 확인',
+   d:"돈을 보내고 나면 협상할 힘이 사라집니다. 이체 전에 집에 들러 누수·파손 같은 <b>하자</b>, 두고 가기로 한 <b>옵션</b>(에어컨·붙박이장 등), 짐과 쓰레기가 다 빠졌는지 확인하세요. 계약 때와 달라진 게 있으면 이체 전에 이야기해야 합니다.<div class='rmBtns'><a class='rmBtn main' href='/rental-care.html'>📋 하자 점검 체크리스트</a></div>"},
+  {id:'d5',t:'관리비·공과금 정산하기',
+   s:'잔금일 기준 중간 정산서를 받아 매도인과 정산',
+   d:"관리사무소에서 잔금일 기준 <b>중간 정산서</b>를 받아 매도인과 정산합니다. 선수관리비 승계 여부, 장기수선충당금(세입자가 있었다면)도 이때 정리하세요. 도시가스는 검침 후 정산을 요청합니다."},
+  {id:'d6',t:'소유자 계좌로 이체하고 이체확인증 보관하기',
+   s:'캡처 말고 은행 이체확인증으로 — 분쟁 때 가장 확실한 증거',
+   d:"<b>등기부상 소유자 명의 계좌</b>로만 보냅니다. 보낸 뒤에는 화면 캡처가 아니라 은행 앱에서 <b>이체확인증</b>을 내려받아 두세요. 분쟁이 생기면 가장 확실한 증거가 됩니다. 영수증을 받고 열쇠·도어락 비밀번호·카드키를 넘겨받으세요."},
+  {id:'d7',t:'취득세 신고·납부하기',
+   s:'등기를 접수하려면 취득세를 먼저 내야 해요',
+   d:"등기를 접수하려면 취득세를 먼저 내야 합니다. 법정 기한은 취득일부터 60일이지만 등기를 당일에 넣으려면 당일에 냅니다. 위택스에서 전자 납부할 수 있고, 법무사가 대행하면 <b>납부 영수증</b>을 꼭 받아 두세요.<div class='rmBtns'><a class='rmBtn ext' href='https://www.wetax.go.kr' target='_blank' rel='noopener'>💳 위택스 납부 ↗</a><a class='rmBtn main' href='/acquisition-tax.html'>🧾 취득세 계산기</a></div>"},
+  {id:'d8',t:'소유권이전등기 당일 접수하기',
+   s:'법무사에게 접수증(접수번호)을 받아 두세요',
+   d:"법무사가 매도인의 등기권리증, 인감증명서 등을 받아 당일 등기소에 접수합니다. 셀프등기도 가능하지만 대출이 껴 있으면 은행이 법무사를 지정하는 경우가 많아요. <b>접수증</b>(접수번호)을 받아 두면 처리 상황을 인터넷등기소에서 직접 볼 수 있습니다."},
+  {id:'d9',t:'(전세·월세라면) 전입신고 + 확정일자',
+   s:'잔금 치른 그날 처리 — 대항력은 다음 날 0시부터',
+   d:"임차인이라면 잔금을 치르고 그 발로 주민센터(또는 정부24)에서 전입신고와 확정일자를 받으세요. <b>다음 날 0시</b>부터 대항력이 생깁니다. 하루 미루면 그 사이 근저당이 잡힐 경우 내 보증금이 뒤로 밀립니다.<div class='rmBtns'><a class='rmBtn ext' href='https://www.gov.kr' target='_blank' rel='noopener'>🏛️ 정부24 전입신고 ↗</a></div>"}
+ ]},
+ {k:'aft',tag:'AFTER',nm:'잔금 후',items:[
+  {id:'a1',t:'등기가 끝나면 등기부 다시 확인하기',
+   s:'소유자가 내 이름인지, 지우기로 한 권리가 지워졌는지',
+   d:"등기는 접수한 날 바로 끝나지 않습니다. 처리가 끝나면 등기부를 새로 떼서 세 가지를 보세요. ① 소유자가 <b>내 이름</b>으로 바뀌었는지 ② 말소하기로 한 근저당이 <b>지워졌는지</b> ③ 내 대출의 근저당 금액이 약정과 맞는지.<div class='rmBtns'>"+IROS+"</div>"},
+  {id:'a2',t:'등기필정보와 영수증 모아 두기',
+   s:'등기필정보는 재발급이 안 돼요 — 영수증은 팔 때 경비 증빙',
+   d:"법무사에게 <b>등기필정보</b>(예전의 등기권리증)를 받아 잘 보관하세요. 잃어버려도 다시 발급되지 않는 서류입니다. 매매계약서와 취득세·중개보수·법무사 영수증도 함께 모아 두세요. 나중에 집을 팔 때 양도소득세 필요경비를 증빙하는 자료가 됩니다."}
+ ]}
+];
+var JG_COST=[
+ ['tax','취득세 (+지방교육세 등)','/acquisition-tax.html'],
+ ['fee','중개보수','/brokerage-calculator.html'],
+ ['law','법무사 비용'],
+ ['bond','국민주택채권 할인 비용'],
+ ['mgmt','관리비·공과금 정산'],
+ ['move','이사·입주 청소']
+];
+var JG_DOCS=['신분증 원본','도장','법무사·은행이 알려 준 서류','매매계약서','OTP·보안카드','충전된 휴대폰 (이체·본인인증)'];
+var JG_ALL=[]; JG.forEach(function(g){ g.items.forEach(function(it){ JG_ALL.push(it); }); });
+
 var cur=0;
-var KEY='hwonRoadmap';
+var KEY='hwonRoadmap', JKEY='bbJangeum';
 function getSaved(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
 function setSaved(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
+function ga(n,p){ try{ if(window.gtag) gtag('event',n,p||{}); }catch(e){} }
+
+/* 예전 7단계에서 체크해 둔 것을 새 id 로 한 번만 옮긴다 */
+var OLD2NEW=['d1','d3','d5','d6','d8','d9','d7'];
+function jgGet(){
+  var s; try{ s=JSON.parse(localStorage.getItem(JKEY)||'null'); }catch(e){ s=null; }
+  if(!s||typeof s!=='object') s={};
+  s.done=s.done||{}; s.cost=s.cost||{}; s.docs=s.docs||{};
+  if(!s.mig){
+    var old=(getSaved()[1])||[];
+    old.forEach(function(i){ if(OLD2NEW[i]) s.done[OLD2NEW[i]]=1; });
+    s.mig=1; jgSet(s);
+  }
+  return s;
+}
+function jgSet(s){ try{ localStorage.setItem(JKEY,JSON.stringify(s)); }catch(e){} }
+
+function esc(v){ return String(v==null?'':v).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function fmt(n){ return Number(n||0).toLocaleString('ko-KR'); }
+function num(v){ var n=parseInt(String(v==null?'':v).replace(/[^0-9]/g,''),10); return isNaN(n)?0:n; }
+function readWon(n){
+  if(n>=100000000){ var e=Math.floor(n/100000000), m=Math.floor((n%100000000)/10000); return e+'억'+(m?' '+fmt(m)+'만':'')+'원'; }
+  if(n>=10000) return fmt(Math.floor(n/10000))+'만원';
+  return fmt(n)+'원';
+}
+var YOIL=['일','월','화','수','목','금','토'];
+function pDate(v){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v||''); return m?new Date(+m[1],+m[2]-1,+m[3]):null; }
+function md(d){ return (d.getMonth()+1)+'/'+d.getDate()+'('+YOIL[d.getDay()]+')'; }
+function addDays(d,n){ var x=new Date(d.getTime()); x.setDate(x.getDate()+n); return x; }
+function dDiff(d){ var t=new Date(); t.setHours(0,0,0,0); return Math.round((d.getTime()-t.getTime())/86400000); }
+
+/* 체크 한 줄 — 세 탭이 같은 모양을 쓴다 */
+function rowHtml(checked,label,title,desc,attr){
+  return '<div style="border:1.5px solid '+(checked?'#BFE9E6':'var(--line)')+';background:'+(checked?'#F0FAF8':'#fff')+';border-radius:14px;padding:16px;margin-top:10px">'
+  +'<div style="display:flex;align-items:flex-start;gap:12px;cursor:pointer" '+attr+'>'
+  +'<div style="flex:0 0 26px;width:26px;height:26px;border-radius:50%;border:2px solid '+(checked?'#20A6A2':'#CBD5D3')+';background:'+(checked?'#20A6A2':'#fff')+';color:'+(checked?'#fff':'#8AA5A2')+';display:flex;align-items:center;justify-content:center;font-size:.85rem">'+(checked?'✓':label)+'</div>'
+  +'<div style="min-width:0"><div style="font-weight:600;font-size:.95rem;'+(checked?'color:#20A6A2;':'')+'">'+title+'</div>'
+  +'<div style="font-size:.86rem;color:var(--sub);margin-top:6px;line-height:1.6">'+desc+'</div></div></div></div>';
+}
+function setProg(done,total){
+  document.getElementById('rmBar').style.width=(total?done/total*100:0)+'%';
+  document.getElementById('rmProg').textContent=done+' / '+total+' 완료'+(done===total?' — 🎉 이 단계 완주! 부비가 함께했어요':'');
+}
+
+/* ── 잔금 탭 ─────────────────────────────────────────────────────────── */
+function jgList(){
+  var s=jgGet(), D=pDate(s.date), diff=D?dDiff(D):null, n=0, h='';
+  /* 지금 어느 구간에 서 있는지 — 날짜를 넣었을 때만 짚어 준다 */
+  var here = !D ? '' : diff>7 ? '' : diff>0 ? 'pre' : diff===0 ? 'day' : 'aft';
+  JG.forEach(function(g){
+    var dt='';
+    if(D){
+      if(g.k==='pre') dt=md(addDays(D,-7))+' ~ '+md(addDays(D,-1));
+      else if(g.k==='day') dt=md(D)+(s.time?' '+s.time:'');
+      else dt=md(addDays(D,1))+' 이후';
+    }
+    h+='<div class="jgSec"><span class="jgTag">'+g.tag+'</span><span class="nm">'+g.nm+'</span>'
+      +(dt?'<span class="dt">'+dt+'</span>':'')
+      +(here===g.k?'<span class="now">지금 여기</span>':'')+'</div>';
+    g.items.forEach(function(it){
+      n++;
+      h+=rowHtml(!!s.done[it.id],n,it.t,it.d,'data-jg="'+it.id+'"');
+    });
+  });
+  document.getElementById('rmWrap').innerHTML=h;
+  var done=JG_ALL.filter(function(it){ return s.done[it.id]; }).length;
+  setProg(done,JG_ALL.length);
+}
+function jgPlanState(){
+  var s=jgGet(), D=pDate(s.date), dd=document.getElementById('jgDd'), msg=document.getElementById('jgMsg');
+  if(!dd||!msg) return;
+  if(!D){ dd.hidden=true; msg.className='jgMsg'; msg.textContent='잔금일을 넣으면 준비 구간 날짜와 남은 일수를 계산해 드려요. 입력한 내용은 이 기기에만 저장됩니다.'; return; }
+  var diff=dDiff(D), w=D.getDay();
+  dd.hidden=false; dd.textContent=diff>0?'D-'+diff:diff===0?'D-DAY':'D+'+(-diff);
+  var hr=s.time?parseInt(s.time.slice(0,2),10):null, cls='jgMsg', t='';
+  if(diff<0){
+    t='잔금일이 지났어요. 아래 <span class="strong">잔금 후</span> 항목을 확인하세요. 소유권이전등기는 잔금일부터 60일 안에 신청해야 합니다.';
+  }else if(w===0||w===6){
+    cls+=' warn';
+    t='<span class="strong">'+YOIL[w]+'요일이에요.</span> 은행 창구와 등기소가 닫혀 있어 대출 실행이나 등기 접수가 그날 안 될 수 있습니다. 평일 오전으로 옮길 수 있는지 중개사·은행과 상의해 보세요.';
+  }else if(hr!==null&&hr>=12){
+    cls+=' warn';
+    t='<span class="strong">오후 약속이에요.</span> 은행 창구는 보통 오후 4시에 닫습니다. 서류나 이체에 문제가 생기면 당일 수습이 어려우니 가능하면 오전으로 잡으세요.'+(w===5?' 금요일이라 꼬이면 주말을 넘기게 됩니다.':'');
+  }else if(w===5){
+    cls+=' warn';
+    t='<span class="strong">금요일이에요.</span> 문제가 생기면 주말을 넘기게 됩니다.'+(hr===null?' 시간은 오전으로 잡으세요.':' 오전인 건 잘하셨어요.')+' 서류와 이체 한도를 미리 더 꼼꼼히 확인해 두세요.';
+  }else{
+    cls+=' ok';
+    t=(hr===null?'✓ 평일이에요. 시간은 오전으로 잡으세요.':'✓ 평일 오전 — 좋은 선택이에요.')+' 공휴일·대체공휴일이 아닌지만 한 번 더 확인하세요.';
+  }
+  if(diff>7) t+=' 준비 구간은 '+md(addDays(D,-7))+'부터지만, 이체 한도와 대출 일정은 지금 확인해 둬도 좋아요.';
+  msg.className=cls; msg.innerHTML=t;
+}
+function jgCostState(){
+  var s=jgGet(), sum=0;
+  JG_COST.forEach(function(c){ sum+=num(s.cost[c[0]]); });
+  var own=num(s.own), sv=document.getElementById('jgSumV'), nd=document.getElementById('jgNeed');
+  if(sv) sv.textContent=sum?fmt(sum)+'원':'0원';
+  if(!nd) return;
+  if(!sum&&!own){ nd.hidden=true; return; }
+  nd.hidden=false;
+  nd.innerHTML='잔금일 전후로 내 계좌에서 나갈 돈'
+    +'<span class="big">약 '+readWon(own+sum)+'</span>'
+    +(own?'내가 보낼 잔금 '+readWon(own)+' + 추가 비용 '+readWon(sum)+'. ':'')
+    +'이체 <b>1회·1일 한도</b>가 이 금액을 넘는지 미리 확인하세요. 대출금이 매도인 계좌로 바로 나가면 그만큼은 한도에서 빠집니다.';
+}
+function jgDocState(){
+  var s=jgGet(), c=0;
+  JG_DOCS.forEach(function(_,i){ if(s.docs[i]) c++; });
+  var e=document.getElementById('jgDocCnt'); if(e) e.textContent=c+' / '+JG_DOCS.length;
+  [].forEach.call(document.querySelectorAll('.jgDoc'),function(el){
+    var on=!!s.docs[el.dataset.i]; el.classList.toggle('on',on);
+    el.querySelector('.bx').textContent=on?'✓':'';
+    el.setAttribute('aria-checked',on?'true':'false');
+  });
+}
+function jgChrome(){
+  var s=jgGet(), top=document.getElementById('jgTop'), bot=document.getElementById('jgBottom');
+  top.innerHTML='<div class="jgPlan">'
+   +'<div class="jgPlanT"><span class="ttl">🗓 잔금 플래너</span><span class="jgDd" id="jgDd" hidden></span></div>'
+   +'<div class="jgF">'
+   +'<label><span class="lb">잔금일</span><input type="date" id="jgDate" value="'+esc(s.date||'')+'"></label>'
+   +'<label><span class="lb">잔금 시간</span><input type="time" id="jgTime" value="'+esc(s.time||'')+'"></label>'
+   +'<label class="w"><span class="lb">매물</span><input type="text" id="jgName" maxlength="40" placeholder="예: ○○아파트 101동 1203호" value="'+esc(s.name||'')+'"></label>'
+   +'</div><p class="jgMsg" id="jgMsg"></p></div>';
+  var rows=JG_COST.map(function(c){
+    var v=num(s.cost[c[0]]);
+    return '<div class="jgRow"><span class="k">'+c[1]+(c[2]?'<a href="'+c[2]+'">계산기 ›</a>':'')+'</span>'
+      +'<input type="text" inputmode="numeric" autocomplete="off" data-cost="'+c[0]+'" placeholder="0" value="'+(v?fmt(v):'')+'" aria-label="'+esc(c[1])+'"><span class="u">원</span></div>';
+  }).join('');
+  var docs=JG_DOCS.map(function(d,i){
+    return '<div class="jgDoc" role="checkbox" tabindex="0" data-i="'+i+'"><span class="bx"></span><span class="tx">'+d+'</span></div>';
+  }).join('');
+  bot.innerHTML='<div class="jgGrid">'
+   +'<div class="jgBox"><div class="jgBoxT">💸 추가 비용</div>'
+   +'<div class="jgBoxS">잔금 말고 같은 날 전후로 나가는 돈이에요. 법무사 견적서를 받으면 그 숫자를 옮겨 적으세요.</div>'
+   +rows
+   +'<div class="jgSum"><span>합계</span><span class="v" id="jgSumV">0원</span></div>'
+   +'<div class="jgRow" style="margin-top:8px;border-bottom:none"><span class="k">내가 직접 보낼 잔금 <span style="color:var(--sub);font-size:.76rem">(대출금 빼고)</span></span>'
+   +'<input type="text" inputmode="numeric" autocomplete="off" id="jgOwn" placeholder="0" value="'+(num(s.own)?fmt(num(s.own)):'')+'" aria-label="내가 직접 보낼 잔금"><span class="u">원</span></div>'
+   +'<div class="jgNeed" id="jgNeed" hidden></div></div>'
+   +'<div class="jgBox"><div class="jgBoxT">🎒 챙길 것 <span class="cnt" id="jgDocCnt"></span></div>'
+   +'<div class="jgBoxS">잔금 날 아침, 집을 나서기 전에 확인하세요.</div>'+docs+'</div>'
+   +'</div>'
+   +'<button type="button" class="jgPrintBtn" id="jgPrintBtn">🖨 한 장으로 뽑기<span class="sm">잔금 날 들고 가세요 — 인쇄하거나 PDF로 저장</span></button>'
+   +'<p class="note">일반적인 매매 잔금 기준입니다. 대출 유무, 세입자 승계, 분양권·입주권 등 거래 형태에 따라 절차와 서류가 달라지니 담당 중개사·법무사·은행과 함께 확인하세요.</p>';
+  jgPlanState(); jgCostState(); jgDocState();
+}
+
+/* 인쇄용 한 장 — 지금 화면의 값과 체크 상태를 그대로 옮긴다 */
+function jgPrint(){
+  var s=jgGet(), D=pDate(s.date), n=0, sum=0;
+  var h='<div class="pH"><img src="/boobi-ring-3d.png" alt=""><span class="t">잔금일 체크리스트</span>'
+   +'<span class="s">잔금 날 들고 가세요<br>부비 · boobi.ai.kr</span></div>'
+   +'<div class="pI"><div><span class="k">잔금일</span>'+(D?D.getFullYear()+'. '+(D.getMonth()+1)+'. '+D.getDate()+'. ('+YOIL[D.getDay()]+')':'')+'</div>'
+   +'<div><span class="k">시간</span>'+esc(s.time||'')+'</div>'
+   +'<div><span class="k">매물</span>'+esc(s.name||'')+'</div></div>';
+  JG.forEach(function(g){
+    var dt='';
+    if(D){ dt=g.k==='pre'?md(addDays(D,-7))+' ~ '+md(addDays(D,-1)):g.k==='day'?md(D):''; }
+    h+='<div class="pS"><span class="g">'+g.tag+'</span><span class="n">'+g.nm+'</span>'+(dt?'<span class="d">'+dt+'</span>':'')+'</div>';
+    g.items.forEach(function(it){
+      n++;
+      h+='<div class="pR"><span class="pB">'+(s.done[it.id]?'✓':'')+'</span><span class="pN">'+n+'</span>'
+        +'<span><span class="pT">'+it.t+'</span><span class="pD">'+it.s+'</span></span></div>';
+    });
+  });
+  h+='<div class="pG"><div><div class="pS"><span class="n">추가 비용</span></div>';
+  JG_COST.forEach(function(c){ var v=num(s.cost[c[0]]); sum+=v;
+    h+='<div class="pC"><span>'+c[1]+'</span><span class="v">'+(v?fmt(v):'')+' 원</span></div>'; });
+  h+='<div class="pC sum"><span>합계</span><span class="v">'+(sum?fmt(sum):'')+' 원</span></div></div>'
+   +'<div><div class="pS"><span class="n">챙길 것</span></div>';
+  JG_DOCS.forEach(function(d,i){
+    h+='<div class="pR"><span class="pB">'+(s.docs[i]?'✓':'')+'</span><span class="pT" style="font-weight:600">'+d+'</span></div>'; });
+  h+='</div></div>'
+   +'<div class="pF">일반적인 매매 잔금 기준의 체크 항목입니다. 대출 유무·세입자 승계·분양권 등 거래 형태에 따라 절차와 서류가 달라지니 담당 중개사·법무사·은행과 함께 확인하세요. 항목별 자세한 설명은 boobi.ai.kr/moving-guide.html</div>';
+  document.getElementById('jgPrint').innerHTML=h;
+  document.body.classList.add('jgPrinting');
+  ga('jg_print',{filled:D?1:0});
+  /* 링 이미지가 아직 안 왔으면 빈 칸으로 찍힌다 — 잠깐만 기다렸다 연다 */
+  var img=document.querySelector('#jgPrint img'), fired=false;
+  function go(){ if(fired) return; fired=true; window.print(); }
+  if(img&&!img.complete){ img.onload=go; img.onerror=go; setTimeout(go,900); } else go();
+}
+window.addEventListener('afterprint',function(){ document.body.classList.remove('jgPrinting'); });
+
 function render(){
- var wrap=document.getElementById('rmWrap');
- var saved=getSaved();
- var done=saved[cur]||[];
- var h='';
+ var isJ=(cur===1);
+ document.getElementById('jgTop').hidden=!isJ;
+ document.getElementById('jgBottom').hidden=!isJ;
+ if(isJ){
+   if(!document.getElementById('jgDate')) jgChrome();
+   jgList();
+   return;
+ }
+ var saved=getSaved(), done=saved[cur]||[], h='';
  RM[cur].forEach(function(step,i){
-  var checked=done.indexOf(i)>-1;
-  h+='<div style="border:1.5px solid '+(checked?'#BFE9E6':'var(--line)')+';background:'+(checked?'#F0FAF8':'#fff')+';border-radius:14px;padding:16px;margin-top:10px">'
-  +'<div style="display:flex;align-items:flex-start;gap:12px;cursor:pointer" onclick="toggle('+i+')">'
-  +'<div style="flex:0 0 26px;width:26px;height:26px;border-radius:50%;border:2px solid '+(checked?'#20A6A2':'#CBD5D3')+';background:'+(checked?'#20A6A2':'#fff')+';color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem">'+(checked?'✓':(i+1))+'</div>'
-  +'<div><div style="font-weight:600;font-size:.95rem;'+(checked?'color:#20A6A2;':'')+'">'+step[0]+'</div>'
-  +'<div style="font-size:.86rem;color:var(--sub);margin-top:6px;line-height:1.6">'+step[1]+'</div></div></div></div>';
+  h+=rowHtml(done.indexOf(i)>-1,i+1,step[0],step[1],'onclick="toggle('+i+')"');
  });
- wrap.innerHTML=h;
- var total=RM[cur].length;
- document.getElementById('rmBar').style.width=(done.length/total*100)+'%';
- document.getElementById('rmProg').textContent=done.length+' / '+total+' 완료'+(done.length===total?' — 🎉 이 단계 완주! 부비가 함께했어요':'');
+ document.getElementById('rmWrap').innerHTML=h;
+ setProg(done.length,RM[cur].length);
 }
 function toggle(i){
  var saved=getSaved();
@@ -247,6 +599,54 @@ document.getElementById('rmTab').addEventListener('click',function(e){
  cur=+e.target.dataset.t;
  render();
 });
+
+/* 잔금 탭의 체크 — 설명 안의 링크·버튼을 누른 건 체크로 치지 않는다 */
+document.getElementById('rmWrap').addEventListener('click',function(e){
+  if(e.target.closest('a')) return;
+  var r=e.target.closest('[data-jg]'); if(!r) return;
+  var s=jgGet(), id=r.getAttribute('data-jg');
+  if(s.done[id]) delete s.done[id]; else s.done[id]=1;
+  jgSet(s); jgList();
+});
+document.getElementById('jgTop').addEventListener('input',function(e){
+  var s=jgGet(), id=e.target.id;
+  if(id==='jgDate') s.date=e.target.value;
+  else if(id==='jgTime') s.time=e.target.value;
+  else if(id==='jgName') s.name=e.target.value.slice(0,40);
+  else return;
+  jgSet(s);
+  if(id!=='jgName'){ jgPlanState(); jgList(); }
+  if(id==='jgDate'&&s.date) ga('jg_date_set',{d:dDiff(pDate(s.date))});
+});
+var jgBot=document.getElementById('jgBottom');
+jgBot.addEventListener('input',function(e){
+  var el=e.target, k=el.getAttribute('data-cost');
+  if(!k&&el.id!=='jgOwn') return;
+  var v=num(el.value), s=jgGet();
+  el.value=v?fmt(v):'';            /* 천 단위 쉼표는 치는 동안 붙여 준다 */
+  if(k){ if(v) s.cost[k]=v; else delete s.cost[k]; } else { s.own=v; }
+  jgSet(s); jgCostState();
+});
+function jgDocToggle(el){
+  var s=jgGet(), i=el.dataset.i;
+  if(s.docs[i]) delete s.docs[i]; else s.docs[i]=1;
+  jgSet(s); jgDocState();
+}
+jgBot.addEventListener('click',function(e){
+  var d=e.target.closest('.jgDoc'); if(d){ jgDocToggle(d); return; }
+  if(e.target.closest('#jgPrintBtn')) jgPrint();
+});
+jgBot.addEventListener('keydown',function(e){
+  if(e.key!==' '&&e.key!=='Enter') return;
+  var d=e.target.closest('.jgDoc'); if(!d) return;
+  e.preventDefault(); jgDocToggle(d);
+});
+
+/* #jangeum 으로 들어오면 잔금 탭을 연 채로 시작한다 — 링크로 바로 보낼 수 있게 */
+if(/^#(jangeum|잔금)$/.test(decodeURIComponent(location.hash||''))){
+  cur=1;
+  document.querySelectorAll('#rmTab button').forEach(function(b){ b.classList.toggle('on',b.dataset.t==='1'); });
+}
 render();
 </script>
 
