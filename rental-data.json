@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:45:54.824Z",
+  "updatedAt": "2026-12-06T04:30:38.259Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
   "count": 43,
   "schema": {
@@ -243,21 +243,6 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021163",
-      "provider": "LH",
-      "ltype": "매입임대",
-      "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
-      "region": "서울특별시",
-      "units": null,
-      "target": "공고일 현재(2026.12.03.) 무주택자인 미혼 청년으로서 소득 기준을 충족하는, ① 대학생 및 대학원생(입학·복학 예정자 포함) ② 19세 이상 39세 이하인 사람(1986.12.04. ~ 2007.12.03. 출생자) * ②은 3순위에 한하여 신청 가능합니다.",
-      "rcritStart": "2026-12-14",
-      "rcritEnd": "2026-12-16",
-      "winnerDate": "2027-02-26",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
       "id": "LH-2015122300021157",
       "provider": "LH",
       "ltype": "매입임대",
@@ -284,6 +269,21 @@
       "rcritEnd": "2026-12-16",
       "winnerDate": "2027-04-14",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
+      "id": "LH-2015122300021163",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "region": "서울특별시",
+      "units": null,
+      "target": "공고일 현재(2026.12.03.) 무주택자인 미혼 청년으로서 소득 기준을 충족하는, ① 대학생 및 대학원생(입학·복학 예정자 포함) ② 19세 이상 39세 이하인 사람(1986.12.04. ~ 2007.12.03. 출생자) * ②은 3순위에 한하여 신청 가능합니다.",
+      "rcritStart": "2026-12-14",
+      "rcritEnd": "2026-12-16",
+      "winnerDate": "2027-02-26",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
@@ -438,21 +438,6 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021086",
-      "provider": "LH",
-      "ltype": "매입임대",
-      "name": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
-      "region": "전국",
-      "units": null,
-      "target": "입주자모집공고일(2026.11.24.) 현재 사업대상지역(강동구, 강서구, 금천구, 노원구, 동대문구, 서대문구, 서초구, 성북구, 은평구)에 주민등록이 등재되어 있는 무주택세대구성원으로서 아래의 1, 2순위 자격을 갖춘 자",
-      "rcritStart": "2026-12-21",
-      "rcritEnd": "2026-12-23",
-      "winnerDate": "9999-01-01",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
       "id": "LH-2015122300021105",
       "provider": "LH",
       "ltype": "매입임대",
@@ -464,6 +449,21 @@
       "rcritEnd": "2026-12-23",
       "winnerDate": "9999-01-01",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
+      "id": "LH-2015122300021086",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+      "region": "전국",
+      "units": null,
+      "target": "입주자모집공고일(2026.11.24.) 현재 사업대상지역(강동구, 강서구, 금천구, 노원구, 동대문구, 서대문구, 서초구, 성북구, 은평구)에 주민등록이 등재되어 있는 무주택세대구성원으로서 아래의 1, 2순위 자격을 갖춘 자",
+      "rcritStart": "2026-12-21",
+      "rcritEnd": "2026-12-23",
+      "winnerDate": "9999-01-01",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
