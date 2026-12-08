@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T22:30:27.821Z",
+  "updatedAt": "2026-12-08T08:48:33.941Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 43,
+  "count": 46,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -17,6 +17,21 @@
     "note": "비고(선택)"
   },
   "items": [
+    {
+      "id": "LH-2015122300021182",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+      "region": "충청북도",
+      "units": null,
+      "target": "신청자격 :  에 대한 정보 제공  공통신청자격 *공고일(2026.11.26.)기준 무주택세대구성원이며, 주민등록표등본상 충청북도에 거주하고 있는 자에 한하여 신청 가능 기타사항 * 반드시 공고문을 통해 세부 내용을 숙지하신 후 신청하여 주시기 바랍니다 접수처정보 접수처정보 : 소재지,",
+      "rcritStart": "2026-12-07",
+      "rcritEnd": "2026-12-09",
+      "winnerDate": "2027-01-21",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
     {
       "id": "LH-2015122300021136",
       "provider": "LH",
@@ -408,6 +423,21 @@
       "_src": "lh-api"
     },
     {
+      "id": "LH-2015122300021179",
+      "provider": "LH",
+      "ltype": "국민임대",
+      "name": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+      "region": "전북특별자치도",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2026-12-22",
+      "rcritEnd": "2026-12-23",
+      "winnerDate": "2027-02-18",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021179&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
       "id": "LH-2015122300021172",
       "provider": "LH",
       "ltype": "행복주택",
@@ -438,6 +468,21 @@
       "_src": "lh-api"
     },
     {
+      "id": "LH-2015122300021105",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "region": "전국",
+      "units": null,
+      "target": "입주자모집공고일(2026.11.24.) 현재 사업대상지역에 주민등록이 등재되어 있는 65세 이상(1961.11.24 이전 출생)의 무주택세대구성원으로서, 아래의 1, 2순위 자격을 갖춘 자(공고문 참조)",
+      "rcritStart": "2026-12-21",
+      "rcritEnd": "2026-12-23",
+      "winnerDate": "9999-01-01",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
       "id": "LH-2015122300021086",
       "provider": "LH",
       "ltype": "매입임대",
@@ -453,17 +498,17 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021105",
+      "id": "LH-2015122300021167",
       "provider": "LH",
-      "ltype": "매입임대",
-      "name": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
-      "region": "전국",
+      "ltype": "공공임대",
+      "name": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+      "region": "강원특별자치도",
       "units": null,
-      "target": "입주자모집공고일(2026.11.24.) 현재 사업대상지역에 주민등록이 등재되어 있는 65세 이상(1961.11.24 이전 출생)의 무주택세대구성원으로서, 아래의 1, 2순위 자격을 갖춘 자(공고문 참조)",
-      "rcritStart": "2026-12-21",
-      "rcritEnd": "2026-12-23",
-      "winnerDate": "9999-01-01",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2026-12-29",
+      "rcritEnd": "2026-12-30",
+      "winnerDate": "2027-02-25",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
