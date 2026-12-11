@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T02:21:02.933Z",
+  "updatedAt": "2026-12-11T12:29:32.800Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 40,
+  "count": 38,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -585,36 +585,6 @@
       "winnerDate": null,
       "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313647",
       "note": "공고 2026-11-23",
-      "_src": "sh-web"
-    },
-    {
-      "id": "SH-313509",
-      "provider": "SH",
-      "ltype": "기타",
-      "name": "[토지지원 사회주택]에어스페이스 신림4호점_어울리 입주자 모집 공고",
-      "region": "서울",
-      "units": null,
-      "target": "자세한 자격은 공고문 확인",
-      "rcritStart": null,
-      "rcritEnd": null,
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313509",
-      "note": "공고 2026-11-20",
-      "_src": "sh-web"
-    },
-    {
-      "id": "SH-313503",
-      "provider": "SH",
-      "ltype": "기타",
-      "name": "[토지지원 사회주택]에어스페이스 신림3호점_어울리 입주자 모집 공고",
-      "region": "서울",
-      "units": null,
-      "target": "자세한 자격은 공고문 확인",
-      "rcritStart": null,
-      "rcritEnd": null,
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313503",
-      "note": "공고 2026-11-20",
       "_src": "sh-web"
     }
   ]
