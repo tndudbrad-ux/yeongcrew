@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:32:42.545Z",
+  "updatedAt": "2026-12-14T11:13:44.465Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
   "count": 39,
   "schema": {
@@ -123,21 +123,6 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021162",
-      "provider": "LH",
-      "ltype": "영구임대",
-      "name": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
-      "region": "경상남도",
-      "units": null,
-      "target": "무주택 등 · 자격은 공고문 확인",
-      "rcritStart": "2026-12-16",
-      "rcritEnd": "2026-12-16",
-      "winnerDate": "2027-03-16",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
       "id": "SH-313843",
       "provider": "SH",
       "ltype": "기타",
@@ -211,6 +196,21 @@
       "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=314150",
       "note": "공고 2026-11-30",
       "_src": "sh-web"
+    },
+    {
+      "id": "LH-2015122300021175",
+      "provider": "LH",
+      "ltype": "영구임대",
+      "name": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
+      "region": "전북특별자치도",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2026-12-22",
+      "rcritEnd": "2026-12-22",
+      "winnerDate": "2027-03-17",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "note": null,
+      "_src": "lh-api"
     },
     {
       "id": "LH-2015122300021166",
@@ -423,6 +423,36 @@
       "_src": "lh-api"
     },
     {
+      "id": "SH-314821",
+      "provider": "SH",
+      "ltype": "기타",
+      "name": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+      "region": "서울",
+      "units": 4,
+      "target": "(예비)신혼부부 또는 6세이하 자녀를 둔 한부모가족",
+      "rcritStart": "2026-12-21",
+      "rcritEnd": "2027-01-04",
+      "winnerDate": "2027-03-15",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=314821",
+      "note": "공고 2026-12-14",
+      "_src": "sh-web"
+    },
+    {
+      "id": "LH-2015122300021209",
+      "provider": "LH",
+      "ltype": "영구임대",
+      "name": "괴산증평3 영구임대주택 예비입주자 모집 공고[2026.12.14]",
+      "region": "충청북도",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2026-12-28",
+      "rcritEnd": "2027-01-28",
+      "winnerDate": "2027-05-26",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021209&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
       "id": "SH-heemang-housing-2026",
       "provider": "SH",
       "ltype": "공공기숙사",
@@ -570,36 +600,6 @@
       "winnerDate": null,
       "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313943",
       "note": "공고 2026-11-30",
-      "_src": "sh-web"
-    },
-    {
-      "id": "SH-313481",
-      "provider": "SH",
-      "ltype": "매입임대",
-      "name": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 마을과집 협동조합)",
-      "region": "서울",
-      "units": null,
-      "target": "자세한 자격은 공고문 확인",
-      "rcritStart": null,
-      "rcritEnd": null,
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313481",
-      "note": "공고 2026-11-23",
-      "_src": "sh-web"
-    },
-    {
-      "id": "SH-313647",
-      "provider": "SH",
-      "ltype": "기타",
-      "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
-      "region": "서울",
-      "units": null,
-      "target": "모집공고일 현재 서울특별시에 거주하는 무주택자로 소득기준 / 자산기준 / 자동차가액 기준을 모두 충족하는 자",
-      "rcritStart": null,
-      "rcritEnd": null,
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313647",
-      "note": "공고 2026-11-23",
       "_src": "sh-web"
     }
   ]
