@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:15:08.997Z",
+  "updatedAt": "2026-12-16T04:07:17.797Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
   "count": 41,
   "schema": {
@@ -93,7 +93,7 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021192",
+      "id": "LH-2015122300021224",
       "provider": "LH",
       "ltype": "장기전세",
       "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
@@ -103,7 +103,7 @@
       "rcritStart": "2026-12-21",
       "rcritEnd": "2026-12-23",
       "winnerDate": "2027-04-08",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
