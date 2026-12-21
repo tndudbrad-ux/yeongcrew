@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T02:57:34.308Z",
+  "updatedAt": "2026-12-21T18:38:33.490Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 42,
+  "count": 44,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -438,6 +438,21 @@
       "_src": "sh-web"
     },
     {
+      "id": "SH-315160",
+      "provider": "SH",
+      "ltype": "장기전세",
+      "name": "제9차 장기전세주택2(미리내집) 입주자 모집 공고(2026. 12. 21.)",
+      "region": "서울",
+      "units": 823,
+      "target": "모집공고일(2026. 12. 21.) 기준 주민등록상 서울특별시에 거주하는 무주택세대구성원(예비신혼부부의 경우 혼인으로 구성될 세대원이 무주택자)으로서, 신청",
+      "rcritStart": "2027-01-04",
+      "rcritEnd": "2027-01-06",
+      "winnerDate": "2027-02-15",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=315160",
+      "note": "공고 2026-12-21",
+      "_src": "sh-web"
+    },
+    {
       "id": "LH-2015122300021215",
       "provider": "LH",
       "ltype": "행복주택",
@@ -466,6 +481,21 @@
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "note": null,
       "_src": "lh-api"
+    },
+    {
+      "id": "SH-315155",
+      "provider": "SH",
+      "ltype": "장기전세",
+      "name": "제52차 장기전세주택 입주자 모집공고(2026.12.21. 공고)",
+      "region": "서울",
+      "units": 1582,
+      "target": "모집공고일 (2026.12.21.) 기준 주민등록상 서울특별시에 거주하는 성년자인 무주택세대구성원으로서, 신청면적별 소득, 총자산, 자동차 보유 기준에",
+      "rcritStart": "2027-01-14",
+      "rcritEnd": "2027-01-15",
+      "winnerDate": "2027-02-17",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=315155",
+      "note": "공고 2026-12-21",
+      "_src": "sh-web"
     },
     {
       "id": "LH-2015122300021170",
