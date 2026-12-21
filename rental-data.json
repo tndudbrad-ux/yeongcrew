@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T15:03:32.074Z",
+  "updatedAt": "2026-12-21T02:57:34.308Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 44,
+  "count": 42,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -645,36 +645,6 @@
       "winnerDate": null,
       "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=314244",
       "note": "공고 2026-12-01",
-      "_src": "sh-web"
-    },
-    {
-      "id": "SH-313947",
-      "provider": "SH",
-      "ltype": "매입임대",
-      "name": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
-      "region": "서울",
-      "units": null,
-      "target": "자세한 자격은 공고문 확인",
-      "rcritStart": null,
-      "rcritEnd": null,
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313947",
-      "note": "공고 2026-11-30",
-      "_src": "sh-web"
-    },
-    {
-      "id": "SH-313943",
-      "provider": "SH",
-      "ltype": "매입임대",
-      "name": "[청년형] 특화형 매입임대주택(구로구) 입주자 모집 공고(운영기관 : 사단법인 길가온복지회)",
-      "region": "서울",
-      "units": null,
-      "target": "자세한 자격은 공고문 확인",
-      "rcritStart": null,
-      "rcritEnd": null,
-      "winnerDate": null,
-      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313943",
-      "note": "공고 2026-11-30",
       "_src": "sh-web"
     }
   ]
