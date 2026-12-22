@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T18:38:33.490Z",
+  "updatedAt": "2026-12-22T04:34:43.109Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 44,
+  "count": 46,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -198,6 +198,36 @@
       "_src": "lh-api"
     },
     {
+      "id": "LH-2015122300021231",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[정정공고][경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+      "region": "경상남도",
+      "units": null,
+      "target": "공고일 현재 무주택세대구성원으로서 신혼·신생아 매입임대주택Ⅰ 소득 및 자산기준을 충족하는, ① 신혼부부 : 공고일 현재 혼인 7년 이내인 사람 ② 예비신혼부부 : 공고일 현재 혼인 예정인 사람으로서 입주일 전일까지 혼인신고를 하는 사람 ③-1 한부모가족 : 6세 이하 자녀를 둔 모자가족",
+      "rcritStart": "2026-12-28",
+      "rcritEnd": "2026-12-30",
+      "winnerDate": "2027-03-19",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021231&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
+      "id": "LH-2015122300021233",
+      "provider": "LH",
+      "ltype": "국민임대",
+      "name": "[정정공고]충주시지역 국민(매입)임대주택 자격완화 입주자 모집 공고('26.12.18)",
+      "region": "충청북도",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2026-12-30",
+      "rcritEnd": "2026-12-30",
+      "winnerDate": null,
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
       "id": "LH-2015122300021228",
       "provider": "LH",
       "ltype": "행복주택",
@@ -333,21 +363,6 @@
       "_src": "lh-api"
     },
     {
-      "id": "LH-2015122300021212",
-      "provider": "LH",
-      "ltype": "매입임대",
-      "name": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
-      "region": "충청북도",
-      "units": null,
-      "target": "？ 공고일 현재 무주택자인 미혼 청년으로서 소득 및 자산 기준을 충족하는, ① 19세 이상39세 이하인 사람 (1986.12.16. ~ 2007.12.15. 출생자) ② 대학교재학생(입학·복학 예정자 포함) ③ 취업준비생(고등학교·대학교 등을 졸업·중퇴 후 2년 이내인 사람으로서 미취업",
-      "rcritStart": "2026-12-28",
-      "rcritEnd": "2026-12-30",
-      "winnerDate": "2027-03-25",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
       "id": "LH-2015122300021204",
       "provider": "LH",
       "ltype": "매입임대",
@@ -374,6 +389,21 @@
       "rcritEnd": "2026-12-30",
       "winnerDate": "2027-03-25",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
+      "id": "LH-2015122300021212",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
+      "region": "충청북도",
+      "units": null,
+      "target": "？ 공고일 현재 무주택자인 미혼 청년으로서 소득 및 자산 기준을 충족하는, ① 19세 이상39세 이하인 사람 (1986.12.16. ~ 2007.12.15. 출생자) ② 대학교재학생(입학·복학 예정자 포함) ③ 취업준비생(고등학교·대학교 등을 졸업·중퇴 후 2년 이내인 사람으로서 미취업",
+      "rcritStart": "2026-12-28",
+      "rcritEnd": "2026-12-30",
+      "winnerDate": "2027-03-25",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
