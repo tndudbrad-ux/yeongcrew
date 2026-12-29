@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T19:46:57.832Z",
+  "updatedAt": "2026-12-29T05:05:27.209Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 55,
+  "count": 57,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -588,6 +588,21 @@
       "_src": "sh-web"
     },
     {
+      "id": "LH-2015122300021232",
+      "provider": "LH",
+      "ltype": "공공임대",
+      "name": "문산당동1_(공임50년)예비입주자모집",
+      "region": "경기도",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2027-01-13",
+      "rcritEnd": "2027-01-14",
+      "winnerDate": "2027-03-15",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
       "id": "SH-315155",
       "provider": "SH",
       "ltype": "장기전세",
@@ -609,7 +624,7 @@
       "name": "2026년 2차 청년 매입임대주택 입주자 모집공고(2026. 12. 28.)",
       "region": "서울",
       "units": 1400,
-      "target": "모집공고일(2026. 12. 28.) 현재 무주택자(본인)이면서",
+      "target": "모집공고일(2026. 12. 28.) 현재 무주택자(본인)이면서 미혼(현재 혼인상태가 아님)인 대학생, 취업준비생, 청년으로서 각 순위 별 소득 및 자산, 자동차",
       "rcritStart": "2027-01-18",
       "rcritEnd": "2027-01-20",
       "winnerDate": "2027-01-22",
@@ -751,6 +766,21 @@
       "url": "https://elandpeer.com/dmc",
       "note": "1차 청약 7/11 접수 종료 · 잔여세대·추가모집 일정은 공식 페이지에서 확인",
       "_src": "manual-curated"
+    },
+    {
+      "id": "SH-315678",
+      "provider": "SH",
+      "ltype": "매입임대",
+      "name": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 유니버설하우징협동조합)",
+      "region": "서울",
+      "units": null,
+      "target": "자세한 자격은 공고문 확인",
+      "rcritStart": null,
+      "rcritEnd": null,
+      "winnerDate": null,
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=315678",
+      "note": "공고 2026-12-29",
+      "_src": "sh-web"
     },
     {
       "id": "SH-315392",
