@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-28T09:19:55+09:00",
+ "updatedAt": "2026-12-30T11:06:00+09:00",
  "source": "한국부동산원 청약홈 (공공데이터포털 Open API)",
  "items": [
+  {
+   "id": "2026000636",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "region": "경기",
+   "addr": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+   "type": "APT",
+   "noticeDate": "2026-12-28",
+   "winnerDate": "2027-01-18",
+   "rcritStart": "2027-01-07",
+   "rcritEnd": "2027-01-11",
+   "units": 52,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
+  },
   {
    "id": "2026000652",
    "name": "서대문포레스트힐 중앙하이츠",
@@ -172,17 +185,30 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
   },
   {
-   "id": "2026000645",
-   "name": "힐스테이트 고덕엘리스트 A34BL",
-   "region": "경기",
-   "addr": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
-   "type": "APT",
-   "noticeDate": "2026-12-17",
-   "winnerDate": "2027-01-05",
-   "rcritStart": "2026-12-22",
-   "rcritEnd": "2026-12-24",
-   "units": 679,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
+   "id": "2026910329",
+   "name": "구미 파크원 데시앙",
+   "region": "경북",
+   "addr": "경상북도 구미시 도량동 산40-4번지 일원",
+   "type": "무순위",
+   "noticeDate": "2026-12-28",
+   "winnerDate": "2027-01-07",
+   "rcritStart": "2027-01-04",
+   "rcritEnd": "2027-01-04",
+   "units": 217,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329"
+  },
+  {
+   "id": "2026910322",
+   "name": "청계 노르웨이숲(15차)",
+   "region": "서울",
+   "addr": "서울특별시 중구 황학동 1756번지 일원",
+   "type": "무순위",
+   "noticeDate": "2026-12-28",
+   "winnerDate": "2027-01-08",
+   "rcritStart": "2027-01-04",
+   "rcritEnd": "2027-01-05",
+   "units": 10,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322"
   },
   {
    "id": "2026930054",
@@ -261,32 +287,6 @@
    "rcritEnd": "2026-12-28",
    "units": 156,
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326"
-  },
-  {
-   "id": "2026910323",
-   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
-   "region": "경기",
-   "addr": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
-   "type": "무순위",
-   "noticeDate": "2026-12-18",
-   "winnerDate": "2026-12-29",
-   "rcritStart": "2026-12-23",
-   "rcritEnd": "2026-12-23",
-   "units": 7,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323"
-  },
-  {
-   "id": "2026910324",
-   "name": "두산위브더제니스 센트럴 사하",
-   "region": "부산",
-   "addr": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
-   "type": "무순위",
-   "noticeDate": "2026-12-17",
-   "winnerDate": "2026-12-28",
-   "rcritStart": "2026-12-22",
-   "rcritEnd": "2026-12-22",
-   "units": 1,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324"
   },
   {
    "id": "2026950104",
