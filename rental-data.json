@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T16:50:28.536Z",
+  "updatedAt": "2026-12-31T04:01:10.407Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
-  "count": 60,
+  "count": 61,
   "schema": {
     "id": "고유 id (provider+식별자)",
     "provider": "HUG | LH | SH | GH | BMC | ETC",
@@ -676,6 +676,21 @@
       "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=315155",
       "note": "공고 2026-12-21",
       "_src": "sh-web"
+    },
+    {
+      "id": "LH-2015122300021214",
+      "provider": "LH",
+      "ltype": "통합공공임대",
+      "name": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
+      "region": "전남광주통합특별시",
+      "units": null,
+      "target": "무주택 등 · 자격은 공고문 확인",
+      "rcritStart": "2027-01-15",
+      "rcritEnd": "2027-01-20",
+      "winnerDate": "2027-06-03",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "note": null,
+      "_src": "lh-api"
     },
     {
       "id": "SH-315686",
