@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:51:57.374Z",
+  "updatedAt": "2027-01-02T15:59:45.022Z",
   "source": "collect-rental.mjs (HUG 든든전세·LH 공식 API + SH 공고 게시판 + 수동 큐레이션)",
   "count": 63,
   "schema": {
@@ -318,6 +318,21 @@
       "_src": "lh-api"
     },
     {
+      "id": "LH-2015122300021273",
+      "provider": "LH",
+      "ltype": "매입임대",
+      "name": "2026년 4차 대구경북지역 신혼ㆍ신생아Ⅱ(전세형) 입주자 모집공고",
+      "region": "대구광역시 외",
+      "units": null,
+      "target": "신청자격 :  에 대한 정보 제공  공통신청자격 공고일 현재 무주택세대구성원으로서 신혼·신생아 매입임대주택Ⅱ 소득 및 자산기준을 충족하는, ① 신혼부부 : 공고일 현재 혼인 7년 이내(혼인신고일이 2019.09.29~2026.09.29)인 사람 ② 예비신혼부부 : 공고일 현재 혼인 예정",
+      "rcritStart": "2027-01-11",
+      "rcritEnd": "2027-01-13",
+      "winnerDate": "2027-03-11",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021273&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "note": null,
+      "_src": "lh-api"
+    },
+    {
       "id": "LH-2015122300021272",
       "provider": "LH",
       "ltype": "매입임대",
@@ -344,21 +359,6 @@
       "rcritEnd": "2027-01-13",
       "winnerDate": "2027-03-11",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021271&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "note": null,
-      "_src": "lh-api"
-    },
-    {
-      "id": "LH-2015122300021273",
-      "provider": "LH",
-      "ltype": "매입임대",
-      "name": "2026년 4차 대구경북지역 신혼ㆍ신생아Ⅱ(전세형) 입주자 모집공고",
-      "region": "대구광역시 외",
-      "units": null,
-      "target": "신청자격 :  에 대한 정보 제공  공통신청자격 공고일 현재 무주택세대구성원으로서 신혼·신생아 매입임대주택Ⅱ 소득 및 자산기준을 충족하는, ① 신혼부부 : 공고일 현재 혼인 7년 이내(혼인신고일이 2019.09.29~2026.09.29)인 사람 ② 예비신혼부부 : 공고일 현재 혼인 예정",
-      "rcritStart": "2027-01-11",
-      "rcritEnd": "2027-01-13",
-      "winnerDate": "2027-03-11",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021273&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "note": null,
       "_src": "lh-api"
     },
