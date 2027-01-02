@@ -297,7 +297,6 @@ var BIZ = {
   name:  '원대시투',
   ceo:   '정수영',
   regNo: '102-32-62074',
-  addr:  '서울특별시 동대문구 천장산로13길 15, 303동 201호(이문동, 이문아이파크자이)',
   tel:   '010-2553-4297',
   mailOrder: '2026-서울동대문-1665', // 통신판매업 신고번호
   email: 'tndud.brad@gmail.com'
@@ -339,9 +338,8 @@ function init(){
   d.innerHTML=(hasLinks?(needRefund?'<div><a href="/refund.html">취소·환불 정책</a></div>':''):'<div><a href="/about.html">소개</a>·<a href="/contact.html">문의</a>·<a href="/terms.html">이용약관</a>·<a href="/refund.html">취소·환불 정책</a>·<a href="/privacy.html">개인정보처리방침</a></div>')+
   '<div class="ln2">부비 boobi.ai.kr · 상호 '+BIZ.name+' · 대표 '+BIZ.ceo+' · 사업자등록번호 '+BIZ.regNo+
   (BIZ.mailOrder ? ' · 통신판매업신고 '+BIZ.mailOrder : '')+
-  '<br>'+BIZ.addr+
-  (BIZ.tel ? ' · 전화 '+BIZ.tel : '')+
-  ' · 문의 '+BIZ.email+' · © 2026 '+BIZ.name+'</div>';
+  '<br>'+(BIZ.tel ? '전화 '+BIZ.tel+' · ' : '')+
+  '문의 '+BIZ.email+' · © 2026 '+BIZ.name+'</div>';
   f.appendChild(d);
 }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
